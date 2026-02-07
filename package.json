@@ -1,0 +1,25 @@
+{
+  "name": "pve-docgen",
+  "version": "0.1.0",
+  "description": "Static documentation compiler for Proxmox VE apidoc.js schemas.",
+  "type": "module",
+  "bin": {
+    "pve-docgen": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "bun run src/cli.ts",
+    "start": "bun run dist/cli.js"
+  },
+  "keywords": [
+    "proxmox",
+    "pve",
+    "documentation",
+    "cli"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.12.12",
+    "typescript": "^5.4.5"
+  }
+}
